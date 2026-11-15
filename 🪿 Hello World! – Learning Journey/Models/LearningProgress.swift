@@ -12,7 +12,7 @@ struct LearningProgress: Codable {
     var logs: [DayLog] = []
 
     var lastLogDate: Date? {
-        logs.map(\.date).max()
+        currentLogs.map(\.date).max()
     }
 
     var streakReferenceDate: Date {
