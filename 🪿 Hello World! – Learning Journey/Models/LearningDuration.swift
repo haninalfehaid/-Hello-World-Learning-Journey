@@ -16,9 +16,9 @@ enum LearningDuration: String, CaseIterable, Codable, Identifiable {
 
     var totalDays: Int {
         switch self {
-        case .week:  return 5
-        case .month: return 30
-        case .year:  return 365
+        case .week:  return 7 - maxFreezes
+        case .month: return 30 - maxFreezes
+        case .year:  return 365 - maxFreezes
         }
     }
 
